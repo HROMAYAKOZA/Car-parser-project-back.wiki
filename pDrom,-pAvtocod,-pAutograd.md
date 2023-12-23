@@ -37,7 +37,7 @@ def privod(priv: str) -> str:
 ```python
 def get_infoDrom(url: str) -> list:
     soup = BeautifulSoup(create_html(url).text, "html.parser")
-    allCars = soup.findAll('a', class_="css-xb5nz8 e1huvdhj1")
+    allCars = soup.findAll('a', class_="css-1oas0dk e1huvdhj1")
     info = []
     for car in allCars:
         try:

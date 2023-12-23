@@ -2,6 +2,7 @@
 Возвращает список машин из базы данных с учётом фильтров.
 ```python
 def sorted_selectFromADS(brand, model, city, price_from, price_to):
+    ...
     return Advertisement.query.filter(
         Advertisement.brand == brand,
         Advertisement.model == model,
